@@ -85,6 +85,7 @@
 | Final Draft AI | AI features inside industry-standard script software | Paid | [Site](https://www.finaldraft.com/) |
 | Boords | AI storyboard generator | Freemium | [Site](https://boords.com/) |
 | Storyboarder | Free storyboarding tool by Wonder Unit | Free | [Site](https://wonderunit.com/storyboarder/) |
+| Storyboard Continuity Planner | Build a timed shot list and record shared references across shots | Free | [Site](https://queststudio.io/free-tools/storyboard-continuity-planner) |
 | FrameForge | Previsualization and storyboarding | Paid | [Site](https://www.frameforge.com/) |
 | Katalist | AI storyboard from script | Freemium | [Site](https://www.katalist.ai/) |
 
