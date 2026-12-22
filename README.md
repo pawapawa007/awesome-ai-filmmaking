@@ -87,6 +87,7 @@
 | Storyboarder | Free storyboarding tool by Wonder Unit | Free | [Site](https://wonderunit.com/storyboarder/) |
 | FrameForge | Previsualization and storyboarding | Paid | [Site](https://www.frameforge.com/) |
 | Katalist | AI storyboard from script | Freemium | [Site](https://www.katalist.ai/) |
+| Agentic Film Set | Filmmaking harness for AI agents, built around 3D previs | Free | [GitHub](https://github.com/PaddyMa/agentic-film-set) |
 
 ---
 
