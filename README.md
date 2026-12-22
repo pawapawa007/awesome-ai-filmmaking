@@ -257,6 +257,7 @@
 | Shotgrid (Autodesk) | Production tracking for VFX and animation | Paid | [Site](https://www.autodesk.com/products/shotgrid/) |
 | ftrack | VFX and animation project management | Paid | [Site](https://www.ftrack.com/) |
 | Celtx | Pre-production and scriptwriting platform | Freemium | [Site](https://www.celtx.com/) |
+| Quarry | Import Fountain or FDX scripts and export a PDF for a table read | Freemium | [Site](https://thestoryshack.com/writer/screenwriting-software/) |
 
 ---
 
