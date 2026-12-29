@@ -142,6 +142,7 @@
 | DaVinci Resolve AI | AI tools in free DaVinci Resolve | Freemium | [Site](https://www.blackmagicdesign.com/products/davinciresolve) |
 | Wondershare Filmora | AI-powered consumer video editor | Freemium | [Site](https://filmora.wondershare.com/) |
 | InVideo AI | AI video creation from text | Freemium | [Site](https://invideo.io/) |
+| ScriptCut | Find interview quotes with AI and arrange them into a paper edit | Freemium | [Site](https://scriptcut.io/) |
 | Pictory | AI video from long form content | Freemium | [Site](https://pictory.ai/) |
 
 ---
